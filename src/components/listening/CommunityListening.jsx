@@ -764,7 +764,7 @@ export const CommunityListening = () => {
                   type="submit"
                   className="px-4 py-2 bg-[#2D5A27] hover:bg-[#1E3F20] text-white font-semibold rounded-lg transition cursor-pointer"
                 >
-                  Protocolar Manifestação
+                  Registrar Manifestação
                 </button>
               </div>
             </form>
