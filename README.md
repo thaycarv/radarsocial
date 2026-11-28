@@ -23,7 +23,7 @@ Na gestão de convênios, fundos e patrocínios incentivados, olhar apenas para 
 * **Avanço físico (regra 0 / 50 / 100):** medido por etapas sequenciais do plano de trabalho (`Não iniciada` = `0%`, `Em andamento` = `50%`, `Concluída` = `100%`), com peso explícito e cálculo automático de dias de atraso na data de corte.
 * **Execução orçamentária *bottom-up*:** totais por rubrica são calculados diretamente a partir dos lançamentos fiscais vinculados (`NF validada`, `Sem NF` ou `Retido por CND`), bloqueando novas despesas acima do saldo livre da rubrica sem remanejamento.
 * **Carteira consolidada:** médias ponderadas pelo orçamento de cada programa, evitando que projetos menores distorçam o indicador global.
-* **Persistência:** aplicação *client-side* com salvamento automático no `localStorage` do navegador e botão para restaurar o cenário inicial de demonstração.
+* **Persistência:** aplicação *client-side* com salvamento automático no `localStorage` do navegador e botão para restaurar os dados iniciais.
 
 ---
 

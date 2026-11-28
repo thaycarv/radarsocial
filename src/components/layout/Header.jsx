@@ -94,7 +94,7 @@ export const Header = ({ activeTab, setActiveTab }) => {
             type="button"
             onClick={resetToDefault}
             className="p-1.5 text-slate-500 hover:text-slate-900 bg-slate-100 hover:bg-slate-200/70 rounded-lg border border-slate-200 transition cursor-pointer"
-            title="Restaurar dados iniciais da demonstração"
+            title="Restaurar dados iniciais"
             aria-label="Restaurar dados iniciais"
           >
             <RotateCcw className="w-4 h-4" />
