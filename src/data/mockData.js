@@ -254,7 +254,7 @@ export const INITIAL_PROJECTS = [
     risks: [
       {
         id: 'r-101-1',
-        description: 'Atraso da operadora local na ativação de fibra óptica do Polo Norte comprometer abertura final',
+        description: 'Atraso da operadora local na ativação de fibra óptica do Polo Norte pode comprometer a abertura final',
         impact: 'Médio',
         mitigation: 'Acionar link secundário via rádio já pré-aprovado caso a fibra passe de 10/07'
       }
@@ -463,7 +463,7 @@ export const INITIAL_PROJECTS = [
     risks: [
       {
         id: 'r-102-1',
-        description: 'Demora na aprovação do remanejamento entre rubricas paralisar o plantio de julho nos 3 terrenos restantes',
+        description: 'Demora na aprovação do remanejamento entre rubricas pode paralisar o plantio de julho nos 3 terrenos restantes',
         impact: 'Alto',
         mitigation: 'Protocolar pedido formal ao financiador até 08/07 priorizando irrigação antes das estufas'
       }
@@ -701,7 +701,7 @@ export const INITIAL_PROJECTS = [
     risks: [
       {
         id: 'r-103-1',
-        description: 'Desengajamento das 12 empresas ainda em consultoria comprometer fechamento antes da Rodada de outubro',
+        description: 'Desengajamento das 12 empresas ainda em consultoria pode comprometer o fechamento antes da Rodada de outubro',
         impact: 'Baixo',
         mitigation: 'Manter visitas presenciais quinzenais de apoio técnico até a conclusão do ciclo em agosto'
       }
@@ -883,7 +883,7 @@ export const INITIAL_PROJECTS = [
     risks: [
       {
         id: 'r-104-1',
-        description: 'Demora do fornecedor na renovação da CND impedir quitação da NF-e #3019 até o fechamento do convênio',
+        description: 'Demora do fornecedor na renovação da CND pode impedir a quitação da NF-e #3019 até o fechamento do convênio',
         impact: 'Médio',
         mitigation: 'Manter bloqueio preventivo na tesouraria e notificar formalmente com prazo até 10/07'
       }
